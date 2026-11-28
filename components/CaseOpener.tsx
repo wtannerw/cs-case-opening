@@ -38,7 +38,7 @@ export default function CaseOpener({ caseData }: { caseData: Case }) {
 
   return (
     <div className="bg-white/5 border border-white/10 rounded-xl p-6 md:p-8 text-center">
-      <div className="relative h-40 overflow-hidden bg-black/80 rounded-lg mb-6 border border-white/10">
+      <div className="relative h-44 overflow-hidden bg-black/80 rounded-lg mb-6 border border-white/10">
         {spinning ? (
           <div
             key={spinKey}
@@ -51,12 +51,16 @@ export default function CaseOpener({ caseData }: { caseData: Case }) {
             {spinItems.map((skin, i) => (
               <div
                 key={i}
-                className="w-32 h-full flex-shrink-0 flex flex-col items-center justify-center px-1 border-r border-white/10"
-                style={{ backgroundColor: skin.color + "22" }}
+                className="w-36 h-full flex-shrink-0 flex flex-col items-center justify-center px-1 border-r border-white/10"
               >
-                <div className="w-16 h-16 rounded-lg mb-1 flex items-center justify-center text-2xl" style={{ backgroundColor: skin.color + "44" }}>
-                  🔫
-                </div>
+                <img
+                  src={skin.image}
+                  alt={skin.name}
+                  className="w-24 h-24 object-contain mb-1"
+                  onError={(e) => {
+                    (e.target as HTMLImageElement).src = "https://via.placeholder.com/96x96/333/fff?text=Skin";
+                  }}
+                />
                 <div className="text-[10px] font-medium truncate w-full text-center px-1" style={{ color: skin.color }}>
                   {skin.name.split("|")[1]?.trim() || skin.name}
                 </div>
@@ -66,7 +70,7 @@ export default function CaseOpener({ caseData }: { caseData: Case }) {
           </div>
         ) : result ? (
           <div className="h-full flex flex-col items-center justify-center">
-            <div className="text-5xl mb-2">💎</div>
+            <img src={result.image} alt={result.name} className="w-28 h-28 object-contain mb-2" />
             <div className="text-lg font-bold" style={{ color: result.color }}>{result.name}</div>
             <div className="text-cs-accent">${result.price.toFixed(2)}</div>
           </div>
