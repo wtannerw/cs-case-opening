@@ -2,41 +2,46 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --bg: #05050a;
-  --card: #0c0c16;
-  --accent: #00ff9d;
-  --accent-glow: rgba(0, 255, 157, 0.4);
-}
-
 body {
-  background: var(--bg);
+  background: #05050a;
   color: white;
   min-height: 100vh;
 }
 
-/* Stronger glows and premium feel */
-.glow-card {
-  box-shadow: 0 0 40px rgba(0, 255, 157, 0.08);
-  transition: all 0.3s ease;
-}
-.glow-card:hover {
-  box-shadow: 0 0 60px rgba(0, 255, 157, 0.25);
-  border-color: var(--accent);
-}
-
+/* Advanced animations */
 @keyframes marquee {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
-.animate-marquee {
-  animation: marquee 25s linear infinite;
-}
+.animate-marquee { animation: marquee 22s linear infinite; }
 
 @keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(1deg); }
 }
-.animate-float {
-  animation: float 4s ease-in-out infinite;
+.animate-float { animation: float 5s ease-in-out infinite; }
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 20px rgba(0, 255, 157, 0.2); }
+  50% { box-shadow: 0 0 40px rgba(0, 255, 157, 0.5); }
+}
+.glow-pulse { animation: glow-pulse 3s ease-in-out infinite; }
+
+@keyframes border-spin {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+.animated-border {
+  background: linear-gradient(90deg, transparent, #00ff9d, transparent);
+  background-size: 200% 100%;
+  animation: border-spin 3s linear infinite;
+}
+
+.glow-card {
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.glow-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 255, 157, 0.15);
+  border-color: #00ff9d;
 }
