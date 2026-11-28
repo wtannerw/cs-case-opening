@@ -11,12 +11,18 @@ export async function GET(request: NextRequest) {
   const steamId = await verifySteamLogin(query);
 
   if (!steamId) {
+    console.log("Steam auth failed, query:", Object.keys(query));
     return NextResponse.redirect(new URL("/?error=steam_auth_failed", request.url));
   }
 
-  // TODO: Create/find user in database, set session cookie or JWT
-  // For now, redirect with steamId in query (replace with proper session later)
-  const redirectUrl = new URL("/", request.url);
-  redirectUrl.searchParams.set("steamId", steamId);
-  return NextResponse.redirect(redirectUrl);
+  const response = NextResponse.redirect(new URL("/", request.url));
+  response.cookies.set("steamId", steamId, {
+    httpOnly: true,
+    secure: false, // allow on localhost
+    sameSite: "lax",
+    maxAge: 60 * 60 * 24 * 30,
+    path: "/",
+  });
+
+  return response;
 }
