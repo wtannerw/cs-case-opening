@@ -1,21 +1,21 @@
 import { Case, Skin } from "./types";
 
 export const sampleSkins: Skin[] = [
-  { id: "karambit-fade", name: "★ Karambit | Fade", weapon: "Knife", rarity: "Extraordinary", color: "#e4ae39", price: 1850, image: "https://steamdb.com/assets/images/skins/cs2/skins/karambit-fade.png" },
-  { id: "m4a4-howl", name: "M4A4 | Howl", weapon: "M4A4", rarity: "Contraband", color: "#e4ae39", price: 1650, image: "https://steamdb.com/assets/images/skins/cs2/skins/m4a4-howl.png" },
-  { id: "awp-dragon-lore", name: "AWP | Dragon Lore", weapon: "AWP", rarity: "Covert", color: "#eb4b4b", price: 4200, image: "https://steamdb.com/assets/images/skins/cs2/skins/awp-dragon-lore.png" },
-  { id: "ak-redline", name: "AK-47 | Redline", weapon: "AK-47", rarity: "Classified", color: "#d32ce6", price: 14.5, image: "https://steamdb.com/assets/images/skins/cs2/skins/ak-47-redline.png" },
-  { id: "awp-asiimov", name: "AWP | Asiimov", weapon: "AWP", rarity: "Covert", color: "#eb4b4b", price: 48, image: "https://steamdb.com/assets/images/skins/cs2/skins/awp-asiimov.png" },
-  { id: "usp-kill-confirmed", name: "USP-S | Kill Confirmed", weapon: "USP-S", rarity: "Covert", color: "#eb4b4b", price: 32, image: "https://steamdb.com/assets/images/skins/cs2/skins/usp-s-kill-confirmed.png" },
-  { id: "m4a1-hyper-beast", name: "M4A1-S | Hyper Beast", weapon: "M4A1-S", rarity: "Covert", color: "#eb4b4b", price: 28, image: "https://steamdb.com/assets/images/skins/cs2/skins/m4a1-s-hyper-beast.png" },
-  { id: "glock-water", name: "Glock-18 | Water Elemental", weapon: "Glock-18", rarity: "Classified", color: "#d32ce6", price: 9.5, image: "https://steamdb.com/assets/images/skins/cs2/skins/glock-18-water-elemental.png" },
-  { id: "ak-vulcan", name: "AK-47 | Vulcan", weapon: "AK-47", rarity: "Covert", color: "#eb4b4b", price: 85, image: "https://steamdb.com/assets/images/skins/cs2/skins/ak-47-vulcan.png" },
-  { id: "awp-lightning", name: "AWP | Lightning Strike", weapon: "AWP", rarity: "Covert", color: "#eb4b4b", price: 320, image: "https://steamdb.com/assets/images/skins/cs2/skins/awp-lightning-strike.png" },
-  { id: "p250-sand", name: "P250 | Sand Dune", weapon: "P250", rarity: "Consumer", color: "#b0c3d9", price: 0.04, image: "https://steamdb.com/assets/images/skins/cs2/skins/p250-sand-dune.png" },
-  { id: "nova-candy", name: "Nova | Candy Apple", weapon: "Nova", rarity: "Industrial", color: "#5e98d9", price: 0.35, image: "https://steamdb.com/assets/images/skins/cs2/skins/nova-candy-apple.png" },
-  { id: "mp9-bulldozer", name: "MP9 | Bulldozer", weapon: "MP9", rarity: "Mil-Spec", color: "#4b69ff", price: 1.2, image: "https://steamdb.com/assets/images/skins/cs2/skins/mp9-bulldozer.png" },
-  { id: "ump-momentum", name: "UMP-45 | Momentum", weapon: "UMP-45", rarity: "Restricted", color: "#8847ff", price: 3.8, image: "https://steamdb.com/assets/images/skins/cs2/skins/ump-45-momentum.png" },
-  { id: "famas-pulse", name: "FAMAS | Pulse", weapon: "FAMAS", rarity: "Restricted", color: "#8847ff", price: 4.5, image: "https://steamdb.com/assets/images/skins/cs2/skins/famas-pulse.png" },
+  { id: "karambit-fade", name: "★ Karambit | Fade", weapon: "Knife", rarity: "Extraordinary", color: "#e4ae39", price: 1850, image: "/skins/knife.jpg" },
+  { id: "m4a4-howl", name: "M4A4 | Howl", weapon: "M4A4", rarity: "Contraband", color: "#e4ae39", price: 1650, image: "/skins/lore.jpg" },
+  { id: "awp-dragon-lore", name: "AWP | Dragon Lore", weapon: "AWP", rarity: "Covert", color: "#eb4b4b", price: 4200, image: "/skins/lore.jpg" },
+  { id: "ak-redline", name: "AK-47 | Redline", weapon: "AK-47", rarity: "Classified", color: "#d32ce6", price: 14.5, image: "/skins/ak.jpg" },
+  { id: "awp-asiimov", name: "AWP | Asiimov", weapon: "AWP", rarity: "Covert", color: "#eb4b4b", price: 48, image: "/skins/awp.jpg" },
+  { id: "usp-kill-confirmed", name: "USP-S | Kill Confirmed", weapon: "USP-S", rarity: "Covert", color: "#eb4b4b", price: 32, image: "/skins/usp.jpg" },
+  { id: "m4a1-hyper-beast", name: "M4A1-S | Hyper Beast", weapon: "M4A1-S", rarity: "Covert", color: "#eb4b4b", price: 28, image: "/skins/awp.jpg" },
+  { id: "glock-water", name: "Glock-18 | Water Elemental", weapon: "Glock-18", rarity: "Classified", color: "#d32ce6", price: 9.5, image: "/skins/glock.jpg" },
+  { id: "ak-vulcan", name: "AK-47 | Vulcan", weapon: "AK-47", rarity: "Covert", color: "#eb4b4b", price: 85, image: "/skins/ak.jpg" },
+  { id: "awp-lightning", name: "AWP | Lightning Strike", weapon: "AWP", rarity: "Covert", color: "#eb4b4b", price: 320, image: "/skins/awp.jpg" },
+  { id: "p250-sand", name: "P250 | Sand Dune", weapon: "P250", rarity: "Consumer", color: "#b0c3d9", price: 0.04, image: "/skins/sand.jpg" },
+  { id: "nova-candy", name: "Nova | Candy Apple", weapon: "Nova", rarity: "Industrial", color: "#5e98d9", price: 0.35, image: "/skins/sand.jpg" },
+  { id: "mp9-bulldozer", name: "MP9 | Bulldozer", weapon: "MP9", rarity: "Mil-Spec", color: "#4b69ff", price: 1.2, image: "/skins/glock.jpg" },
+  { id: "ump-momentum", name: "UMP-45 | Momentum", weapon: "UMP-45", rarity: "Restricted", color: "#8847ff", price: 3.8, image: "/skins/usp.jpg" },
+  { id: "famas-pulse", name: "FAMAS | Pulse", weapon: "FAMAS", rarity: "Restricted", color: "#8847ff", price: 4.5, image: "/skins/ak.jpg" },
 ];
 
 export const sampleCases: Case[] = [
