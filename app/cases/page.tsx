@@ -3,40 +3,35 @@ import { sampleCases } from "@/lib/cases";
 
 export default function CasesPage() {
   return (
-    <div className="max-w-7xl mx-auto px-4 py-12">
-      <div className="text-center mb-12">
-        <h1 className="text-5xl font-black mb-3">Cases</h1>
-        <p className="text-gray-400">Choose your case. All openings are provably fair.</p>
-      </div>
+    <div className="max-w-7xl mx-auto px-4 py-16">
+      <h1 className="text-6xl font-black text-center mb-4">Cases</h1>
+      <p className="text-center text-gray-400 mb-16 text-lg">Choose your case</p>
 
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {sampleCases.map((c) => {
-          const topSkins = [...c.items]
-            .sort((a, b) => b.skin.price - a.skin.price)
-            .slice(0, 3);
-
+          const topSkins = [...c.items].sort((a, b) => b.skin.price - a.skin.price).slice(0, 3);
           return (
             <Link
               key={c.id}
               href={`/cases/${c.id}`}
-              className="group bg-[#0c0c14] border border-white/10 rounded-2xl overflow-hidden hover:border-[#00ff9d]/60 hover:shadow-[0_0_30px_rgba(0,255,157,0.15)] transition"
+              className="glow-card group bg-[#0c0c16] border border-white/10 rounded-3xl overflow-hidden"
             >
-              <div className="aspect-square bg-gradient-to-b from-[#111] to-black relative flex items-center justify-center p-4">
-                <div className="flex items-end -space-x-4">
+              <div className="aspect-square bg-gradient-to-br from-[#0a0a14] to-black relative flex items-center justify-center">
+                <div className="flex items-end justify-center -space-x-6">
                   {topSkins.map((item, i) => (
                     <img
                       key={item.skin.id}
                       src={item.skin.image}
                       alt=""
-                      className="w-16 h-16 md:w-20 md:h-20 object-contain drop-shadow-2xl"
-                      style={{ zIndex: 10 - i, transform: `translateY(${i * 4}px) rotate(${(i - 1) * 6}deg)` }}
+                      className="w-24 h-24 object-contain drop-shadow-2xl"
+                      style={{ zIndex: 5 - i, transform: `rotate(${(i - 1) * 10}deg) translateY(${i * 8}px)` }}
                     />
                   ))}
                 </div>
               </div>
-              <div className="p-4 text-center border-t border-white/5">
-                <h3 className="font-bold mb-2">{c.name}</h3>
-                <div className="inline-flex items-center gap-2 bg-[#00ff9d]/10 text-[#00ff9d] font-bold px-4 py-1.5 rounded-full text-sm">
+              <div className="p-6 text-center border-t border-white/5">
+                <h3 className="text-2xl font-bold mb-3">{c.name}</h3>
+                <div className="inline-block bg-[#00ff9d] text-black font-black px-6 py-2 rounded-full">
                   ${c.price.toFixed(2)}
                 </div>
               </div>

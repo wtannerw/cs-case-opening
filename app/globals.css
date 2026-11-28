@@ -3,51 +3,40 @@
 @tailwind utilities;
 
 :root {
-  --foreground-rgb: 255, 255, 255;
-  --background-start-rgb: 10, 10, 15;
-  --background-end-rgb: 5, 5, 8;
+  --bg: #05050a;
+  --card: #0c0c16;
+  --accent: #00ff9d;
+  --accent-glow: rgba(0, 255, 157, 0.4);
 }
 
 body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+  background: var(--bg);
+  color: white;
   min-height: 100vh;
 }
 
-/* Custom scrollbar for gaming feel */
-::-webkit-scrollbar {
-  width: 8px;
+/* Stronger glows and premium feel */
+.glow-card {
+  box-shadow: 0 0 40px rgba(0, 255, 157, 0.08);
+  transition: all 0.3s ease;
 }
-::-webkit-scrollbar-track {
-  background: #050508;
-}
-::-webkit-scrollbar-thumb {
-  background: #00ff9d33;
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #00ff9d;
+.glow-card:hover {
+  box-shadow: 0 0 60px rgba(0, 255, 157, 0.25);
+  border-color: var(--accent);
 }
 
-@keyframes roulette {
-  0% { transform: translateX(30%); }
-  100% { transform: translateX(calc(-40 * 8rem + 30%)); }
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 25s linear infinite;
 }
 
-.animate-roulette {
-  animation: roulette 5s cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
 }
-
-@keyframes fade-in {
-  from { opacity: 0; transform: scale(0.95); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-.animate-fade-in {
-  animation: fade-in 0.4s ease-out;
+.animate-float {
+  animation: float 4s ease-in-out infinite;
 }
