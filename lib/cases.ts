@@ -1,6 +1,5 @@
 import { Case, Skin } from "./types";
 
-// Realistic CS2 skins with stable SteamDB image URLs
 export const sampleSkins: Skin[] = [
   { id: "karambit-fade", name: "★ Karambit | Fade", weapon: "Knife", rarity: "Extraordinary", color: "#e4ae39", price: 1850, image: "https://steamdb.com/assets/images/skins/cs2/skins/karambit-fade.png" },
   { id: "m4a4-howl", name: "M4A4 | Howl", weapon: "M4A4", rarity: "Contraband", color: "#e4ae39", price: 1650, image: "https://steamdb.com/assets/images/skins/cs2/skins/m4a4-howl.png" },
@@ -19,26 +18,20 @@ export const sampleSkins: Skin[] = [
   { id: "famas-pulse", name: "FAMAS | Pulse", weapon: "FAMAS", rarity: "Restricted", color: "#8847ff", price: 4.5, image: "https://steamdb.com/assets/images/skins/cs2/skins/famas-pulse.png" },
 ];
 
-// Helper to calculate expected value
-function calcEV(items: { skin: Skin; chance: number }[]): number {
-  const total = items.reduce((s, i) => s + i.chance, 0);
-  return items.reduce((s, i) => s + (i.skin.price * i.chance) / total, 0);
-}
-
 export const sampleCases: Case[] = [
   {
     id: "starter",
     name: "Starter Case",
     price: 0.75,
     image: "",
-    description: "Budget case • ~10% house edge",
+    description: "Great value starter case",
     items: [
-      { skin: sampleSkins.find(s => s.id === "p250-sand")!, chance: 62 },
-      { skin: sampleSkins.find(s => s.id === "nova-candy")!, chance: 22 },
-      { skin: sampleSkins.find(s => s.id === "mp9-bulldozer")!, chance: 10 },
-      { skin: sampleSkins.find(s => s.id === "glock-water")!, chance: 4.5 },
-      { skin: sampleSkins.find(s => s.id === "ak-redline")!, chance: 1.3 },
-      { skin: sampleSkins.find(s => s.id === "usp-kill-confirmed")!, chance: 0.2 },
+      { skin: sampleSkins.find(s => s.id === "p250-sand")!, chance: 55 },
+      { skin: sampleSkins.find(s => s.id === "nova-candy")!, chance: 25 },
+      { skin: sampleSkins.find(s => s.id === "mp9-bulldozer")!, chance: 12 },
+      { skin: sampleSkins.find(s => s.id === "glock-water")!, chance: 5.5 },
+      { skin: sampleSkins.find(s => s.id === "ak-redline")!, chance: 2.2 },
+      { skin: sampleSkins.find(s => s.id === "usp-kill-confirmed")!, chance: 0.3 },
     ],
   },
   {
@@ -46,15 +39,15 @@ export const sampleCases: Case[] = [
     name: "Premium Case",
     price: 4.50,
     image: "",
-    description: "Mid-tier case • ~9% house edge",
+    description: "Solid mid-tier drops",
     items: [
-      { skin: sampleSkins.find(s => s.id === "nova-candy")!, chance: 35 },
-      { skin: sampleSkins.find(s => s.id === "mp9-bulldozer")!, chance: 28 },
-      { skin: sampleSkins.find(s => s.id === "glock-water")!, chance: 18 },
-      { skin: sampleSkins.find(s => s.id === "ak-redline")!, chance: 12 },
-      { skin: sampleSkins.find(s => s.id === "awp-asiimov")!, chance: 5 },
-      { skin: sampleSkins.find(s => s.id === "m4a1-hyper-beast")!, chance: 1.7 },
-      { skin: sampleSkins.find(s => s.id === "awp-lightning")!, chance: 0.3 },
+      { skin: sampleSkins.find(s => s.id === "nova-candy")!, chance: 30 },
+      { skin: sampleSkins.find(s => s.id === "mp9-bulldozer")!, chance: 25 },
+      { skin: sampleSkins.find(s => s.id === "glock-water")!, chance: 20 },
+      { skin: sampleSkins.find(s => s.id === "ak-redline")!, chance: 15 },
+      { skin: sampleSkins.find(s => s.id === "awp-asiimov")!, chance: 7 },
+      { skin: sampleSkins.find(s => s.id === "m4a1-hyper-beast")!, chance: 2.5 },
+      { skin: sampleSkins.find(s => s.id === "awp-lightning")!, chance: 0.5 },
     ],
   },
   {
@@ -62,24 +55,18 @@ export const sampleCases: Case[] = [
     name: "Knife Case",
     price: 25,
     image: "",
-    description: "High-risk case • ~11% house edge",
+    description: "Chance at knives and high-tier skins",
     items: [
-      { skin: sampleSkins.find(s => s.id === "ak-redline")!, chance: 42 },
-      { skin: sampleSkins.find(s => s.id === "awp-asiimov")!, chance: 26 },
-      { skin: sampleSkins.find(s => s.id === "usp-kill-confirmed")!, chance: 16 },
-      { skin: sampleSkins.find(s => s.id === "ak-vulcan")!, chance: 9 },
-      { skin: sampleSkins.find(s => s.id === "m4a4-howl")!, chance: 4.5 },
-      { skin: sampleSkins.find(s => s.id === "karambit-fade")!, chance: 2 },
+      { skin: sampleSkins.find(s => s.id === "ak-redline")!, chance: 38 },
+      { skin: sampleSkins.find(s => s.id === "awp-asiimov")!, chance: 25 },
+      { skin: sampleSkins.find(s => s.id === "usp-kill-confirmed")!, chance: 18 },
+      { skin: sampleSkins.find(s => s.id === "ak-vulcan")!, chance: 11 },
+      { skin: sampleSkins.find(s => s.id === "m4a4-howl")!, chance: 5 },
+      { skin: sampleSkins.find(s => s.id === "karambit-fade")!, chance: 2.5 },
       { skin: sampleSkins.find(s => s.id === "awp-dragon-lore")!, chance: 0.5 },
     ],
   },
 ];
-
-// Log EVs for verification (optional)
-sampleCases.forEach(c => {
-  const ev = calcEV(c.items);
-  console.log(`${c.name}: Price $${c.price} | EV $${ev.toFixed(2)} | Edge ${((1 - ev / c.price) * 100).toFixed(1)}%`);
-});
 
 export function getCaseById(id: string): Case | undefined {
   return sampleCases.find((c) => c.id === id);
