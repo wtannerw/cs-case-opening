@@ -29,7 +29,7 @@ export const sampleSkins: Skin[] = [
 export const sampleCases: Case[] = [
   {
     id: "starter",
-    name: "Starter Case",
+    name: "Starter Case v2",
     price: 0.75,
     image: "",
     description: "Cheap case with mostly low and mid-tier skins",

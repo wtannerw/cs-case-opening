@@ -65,7 +65,7 @@ export default function CaseOpener({ caseData }: { caseData: Case }) {
           </div>
         ) : result ? (
           <div className="h-full flex flex-col items-center justify-center animate-fade-in">
-            <div className="text-5xl mb-1">✨</div>
+            <div className="text-5xl mb-1">💎</div>
             <div className="text-lg md:text-xl font-bold" style={{ color: result.color }}>
               {result.name}
             </div>
