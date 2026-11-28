@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import { Case, Skin } from "@/lib/types";
 import { openCase } from "@/lib/cases";
+import ParticleBurst from "./ParticleBurst";
 
 const ITEM_WIDTH = 150;
 const TOTAL_ITEMS = 70;
