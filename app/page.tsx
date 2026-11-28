@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { sampleCases } from "@/lib/cases";
-import Case3D from "@/components/Case3D";
 import LiveTicker from "@/components/LiveTicker";
 
 export default function Home() {
