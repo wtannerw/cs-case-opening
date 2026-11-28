@@ -35,8 +35,8 @@ body {
 }
 
 @keyframes roulette {
-  0% { transform: translateX(40%); }
-  100% { transform: translateX(calc(-50 * 8rem + 40%)); }
+  0% { transform: translateX(30%); }
+  100% { transform: translateX(calc(-40 * 8rem + 30%)); }
 }
 
 .animate-roulette {
