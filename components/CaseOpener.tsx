@@ -80,22 +80,8 @@ export default function CaseOpener({ caseData }: { caseData: Case }) {
 
   return (
     <div className="bg-[#0c0c16] border border-white/10 rounded-3xl p-6 relative overflow-hidden">
-      {showParticles && (
-        <div className="absolute inset-0 pointer-events-none z-50">
-          {Array.from({ length: 30 }).map((_, i) => (
-            <div
-              key={i}
-              className="absolute w-2 h-2 rounded-full animate-ping"
-              style={{
-                left: `${Math.random() * 100}%`,
-                top: `${Math.random() * 100}%`,
-                backgroundColor: result?.color || "#00ff9d",
-                animationDelay: `${Math.random() * 0.5}s`,
-                animationDuration: `${1 + Math.random()}s`,
-              }}
-            />
-          ))}
-        </div>
+      {showParticles && result && (
+        <ParticleBurst active={showParticles} color={result.color} />
       )}
 
       <div ref={containerRef} className="relative h-52 overflow-hidden rounded-2xl bg-black/80 mb-6">
