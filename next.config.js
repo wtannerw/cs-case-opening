@@ -5,6 +5,8 @@ const nextConfig = {
     domains: [
       "steamcommunity-a.akamaihd.net",
       "community.cloudflare.steamstatic.com",
+      "community.akamai.steamstatic.com",
+      "steamdb.com",
       "via.placeholder.com",
     ],
   },
