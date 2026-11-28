@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { sampleCases } from "@/lib/cases";
-import LiveTicker from "@/components/LiveTicker";
+import Case3D from "@/components/Case3D";
 
 export default function Home() {
   return (
@@ -10,12 +10,12 @@ export default function Home() {
       {/* Hero Banner */}
       <section className="relative h-[520px] overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent z-10" />
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600')] bg-cover bg-center opacity-40" />
+        <div className="absolute inset-0 bg-[url('/hero-cs2.jpg')] bg-cover bg-center opacity-50" />
         <div className="relative z-20 h-full flex items-center px-8 md:px-16">
           <div>
             <div className="inline-block px-3 py-1 bg-red-600 text-xs font-bold rounded mb-4">LIVE EVENT</div>
             <h1 className="text-5xl md:text-7xl font-black leading-tight mb-4">
-              OPEN CASES<br />WIN BIG
+              OPEN CASES<br />WIN BIG 🚀
             </h1>
             <p className="text-xl text-gray-300 mb-8 max-w-md">Provably fair case openings. Instant skins. Real stakes.</p>
             <Link href="/cases" className="inline-block px-10 py-4 bg-[#00ff9d] text-black font-black rounded-lg text-lg hover:bg-white transition">
